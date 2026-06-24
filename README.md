@@ -1,13 +1,13 @@
 # mi-primer-pr
 
-Repositorio de practica para aprender el flujo de Pull Requests con GitHub CLI.
+Repositorio de práctica para aprender el flujo de Pull Requests con GitHub CLI.
 
-## Como contribuir
+## Cómo contribuir
 
-1. Crea una rama nueva
-2. Haz tus cambios
-3. Abre un Pull Request
+1. Creá una rama nueva
+2. Hacé tus cambios
+3. Abrí un Pull Request
 
 ## Contacto
 
-Para dudas, abrir un issue en este repositorio.
+Para dudas, abrí un issue en este repositorio.
